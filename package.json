@@ -10,9 +10,8 @@
   ],
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs",
-      "types": "./dist/index.d.ts"
+  "import": "./dist/index.js",
+  "require": "./dist/index.cjs"
     }
   },
   "scripts": {
@@ -21,9 +20,20 @@
     "test": "jest",
     "prepare": "npm run build"
   },
-  "keywords": [],
+  "keywords": [
+    "value-object",
+    "value-objects",
+    "ddd",
+    "domain-driven-design",
+    "typescript",
+    "validation",
+    "immutable",
+    "uuid",
+    "email",
+    "phone-number"
+  ],
   "author": "Edgar Calvillo",
-  "license": "ISC",
+  "license": "MIT",
   "description": "TypeScript library for creating and validating reusable, robust, and secure Value Objects—strings, numbers, emails, UUIDs, dates, enums, phone numbers, and more. Enables immutable domain logic and centralized validation for DDD-aligned applications.",
   "devDependencies": {
     "@types/jest": "^30.0.0",
